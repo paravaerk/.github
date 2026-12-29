@@ -12,10 +12,10 @@ We believe sustainability is not only about the environment, but also about
 can make, we ask what kind of world it leads to.
 
 **Current project:** Ochre pollution in Danish streams. We are developing a
-low-cost photometer, a method for measuring dissolved iron and a
-mathematical model of ochre treatment wetlands. We chose this project
-because we care about fish such as brown trout, and want them to have better
-streams to live in.
+low-cost photometer, testing a simple field method for measuring dissolved
+iron and building a mathematical model of ochre treatment wetlands. We chose
+this project because we care about fish such as brown trout, and want them
+to have better streams to live in.
 
 We work towards:
 
